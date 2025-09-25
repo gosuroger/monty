@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s, color 0.3s;
+}
+:root {
+    --bg: #f4f6fb;
+    --fg: #2d3a4a;
+    --container-bg: #fff;
+    --container-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    --button-bg: #e3eafc;
+    --button-active: #3a7afe;
+    --button-fg: #fff;
+    --result-bg: #f7fafc;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #181c24;
+        --fg: #e3eafc;
+        --container-bg: #232a36;
+        --container-shadow: 0 2px 16px rgba(0,0,0,0.32);
+        --button-bg: #2d3a4a;
+        --button-active: #3a7afe;
+        --button-fg: #fff;
+        --result-bg: #232a36;
+    }
+}
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+    background: var(--container-bg);
+    border-radius: 12px;
+    box-shadow: var(--container-shadow);
+    padding: 32px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+    text-align: center;
+    color: var(--fg);
+    margin-bottom: 18px;
+}
+.desc {
+    text-align: center;
+    margin-bottom: 24px;
+    color: var(--fg);
+    font-size: 1.05rem;
+}
+.desc a {
+    color: #3a7afe;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+@media (prefers-color-scheme: dark) {
+    .desc a {
+        color: #8bb6ff;
+    }
+    .desc a:visited {
+        color: #b3cfff;
+    }
+}
+.desc a:visited {
+    color: #6a8fdc;
+}
+.desc a:hover, .desc a:focus {
+    color: #1746a2;
+    outline: none;
+}
+.form-group {
+    margin-bottom: 24px;
+    width: 100%;
+    text-align: center;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--fg);
+    font-weight: 500;
+}
+button {
+    background: var(--button-bg);
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    margin: 0 6px 6px 0;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: var(--fg);
+}
+button.selected, button:active {
+    background: var(--button-active);
+    color: var(--button-fg);
+}
+#runBtn {
+    width: 100%;
+    background: var(--button-active);
+    color: var(--button-fg);
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+#result {
+    margin-top: 32px;
+    background: var(--result-bg);
+    border-radius: 8px;
+    padding: 18px 14px;
+    font-size: 1.1rem;
+    color: var(--fg);
+    min-height: 40px;
+    text-align: center;
+}

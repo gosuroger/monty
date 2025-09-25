@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symulator MontyHall Problem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Symulator MontyHall Problem</h1>
+        <div class="desc">
+            <p>Monty Hall Problem to klasyczny problem probabilistyczny. Masz do wyboru kilka bramek, za jedną z nich jest nagroda. Wybierasz jedną, prowadzący odsłania część pustych bramek, a następnie możesz pozostać przy swoim wyborze lub go zmienić. Czy warto zmienić wybór? Sprawdź sam!</p>
+            <p>Więcej informacji:
+                <a href="https://pl.wikipedia.org/wiki/Paradoks_Monty_Halla" target="_blank">Wikipedia (PL)</a> |
+                <a href="https://en.wikipedia.org/wiki/Monty_Hall_problem" target="_blank">Wikipedia (EN)</a> |
+                <a href="https://mathworld.wolfram.com/MontyHallProblem.html" target="_blank">MathWorld</a>
+            </p>
+        </div>
+        <form id="montyForm">
+            <div class="form-group">
+                <label>Zmienić bramkę w ostatnim kroku?</label>
+                <div>
+                    <button type="button" class="switch-btn" data-value="TAK">TAK</button>
+                    <button type="button" class="switch-btn" data-value="NIE">NIE</button>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Ilość powtórzeń eksperymentu:</label>
+                <div>
+                    <button type="button" class="repeat-btn" data-value="1">1</button>
+                    <button type="button" class="repeat-btn" data-value="10">10</button>
+                    <button type="button" class="repeat-btn" data-value="100">100</button>
+                    <button type="button" class="repeat-btn" data-value="1000">1000</button>
+                    <button type="button" class="repeat-btn" data-value="10000">10000</button>
+                    <button type="button" class="repeat-btn" data-value="1000000">1000000</button>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Ilość bramek/walizek:</label>
+                <div>
+                    <button type="button" class="doors-btn" data-value="3">3</button>
+                    <button type="button" class="doors-btn" data-value="5">5</button>
+                    <button type="button" class="doors-btn" data-value="10">10</button>
+                    <button type="button" class="doors-btn" data-value="20">20</button>
+                    <button type="button" class="doors-btn" data-value="100">100</button>
+                </div>
+            </div>
+            <div class="form-group">
+                <button type="submit" id="runBtn">Uruchom eksperyment</button>
+            </div>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
